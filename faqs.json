@@ -1,0 +1,127 @@
+[
+  {
+    "category": "Account",
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, click 'Forgot Password' on the login page, enter your email address, and check your inbox for a reset link. The link expires after 24 hours."
+  },
+  {
+    "category": "Account",
+    "question": "How do I create an account?",
+    "answer": "Click 'Sign Up' on the homepage, fill in your name, email, and password, then verify your email address. Your account will be active immediately after verification."
+  },
+  {
+    "category": "Account",
+    "question": "How do I delete my account?",
+    "answer": "Go to Settings > Account > Delete Account. You will be asked to confirm your password. Note: account deletion is permanent and all your data will be removed within 30 days."
+  },
+  {
+    "category": "Account",
+    "question": "Can I change my email address?",
+    "answer": "Yes. Go to Settings > Profile > Edit Email. You will receive a verification email at your new address. The change takes effect once you click the verification link."
+  },
+  {
+    "category": "Account",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "Go to Settings > Security > Two-Factor Authentication. Choose either SMS or an authenticator app like Google Authenticator. Follow the on-screen steps to complete setup."
+  },
+  {
+    "category": "Billing",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, MasterCard, American Express, PayPal, and bank transfers. All transactions are secured with 256-bit SSL encryption."
+  },
+  {
+    "category": "Billing",
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to Settings > Billing > Cancel Subscription. Your access continues until the end of the current billing period. No refunds are issued for partial months."
+  },
+  {
+    "category": "Billing",
+    "question": "Can I get a refund?",
+    "answer": "We offer a 30-day money-back guarantee on all plans. Contact support within 30 days of purchase with your order ID and reason, and we will process the refund within 5–7 business days."
+  },
+  {
+    "category": "Billing",
+    "question": "How do I upgrade my plan?",
+    "answer": "Go to Settings > Billing > Upgrade Plan. Select the new plan and confirm payment. The upgrade takes effect immediately and you will be charged a prorated amount for the remainder of the billing cycle."
+  },
+  {
+    "category": "Billing",
+    "question": "Where can I find my invoices?",
+    "answer": "All invoices are available under Settings > Billing > Invoice History. You can download them as PDF. Invoices are also emailed to your registered email after each payment."
+  },
+  {
+    "category": "Technical",
+    "question": "Why is the app running slowly?",
+    "answer": "Try clearing your browser cache and cookies, disabling browser extensions, and reloading the page. If the issue persists, check your internet connection speed or try a different browser."
+  },
+  {
+    "category": "Technical",
+    "question": "How do I clear the cache?",
+    "answer": "In Chrome: press Ctrl+Shift+Delete, select 'Cached images and files', then click 'Clear data'. In Safari: go to Safari > Preferences > Advanced > Show Develop menu, then Develop > Empty Caches."
+  },
+  {
+    "category": "Technical",
+    "question": "The app is not loading. What should I do?",
+    "answer": "First check if our service status page shows any outages. Then try: (1) hard refresh with Ctrl+Shift+R, (2) clear cache, (3) try incognito mode, (4) disable VPN if active. If none work, contact support."
+  },
+  {
+    "category": "Technical",
+    "question": "Which browsers are supported?",
+    "answer": "We support the latest two versions of Chrome, Firefox, Safari, and Edge. Internet Explorer is not supported. For the best experience, we recommend Chrome or Firefox."
+  },
+  {
+    "category": "Technical",
+    "question": "Is there a mobile app?",
+    "answer": "Yes! Our mobile app is available for iOS (App Store) and Android (Google Play). Search for our app by name. The mobile app supports all core features available on the web."
+  },
+  {
+    "category": "Privacy",
+    "question": "How is my data stored?",
+    "answer": "Your data is stored on encrypted servers hosted in ISO 27001-certified data centers. We use AES-256 encryption at rest and TLS 1.3 in transit. Data is backed up daily."
+  },
+  {
+    "category": "Privacy",
+    "question": "Do you sell my personal data?",
+    "answer": "No. We never sell your personal data to third parties. We only share data with service providers who help us operate the platform, and only under strict data processing agreements."
+  },
+  {
+    "category": "Privacy",
+    "question": "How do I download my data?",
+    "answer": "Go to Settings > Privacy > Download My Data. We will prepare an archive of all your data and email you a download link within 48 hours. The link is valid for 7 days."
+  },
+  {
+    "category": "Privacy",
+    "question": "Is the platform GDPR compliant?",
+    "answer": "Yes. We are fully GDPR compliant. You have the right to access, correct, and delete your data. Our Data Protection Officer can be reached at dpo@company.com."
+  },
+  {
+    "category": "Support",
+    "question": "How do I contact customer support?",
+    "answer": "You can reach us via: (1) Live chat on our website (Mon–Fri, 9am–6pm GMT), (2) Email at support@company.com (response within 24 hours), or (3) Phone at +1-800-123-4567 for urgent issues."
+  },
+  {
+    "category": "Support",
+    "question": "What are your support hours?",
+    "answer": "Our live chat and phone support are available Monday to Friday, 9am to 6pm GMT. Email support is available 24/7 with a response time of under 24 hours."
+  },
+  {
+    "category": "Support",
+    "question": "How long does it take to get a response?",
+    "answer": "Live chat: under 2 minutes. Email: within 24 hours. Phone: immediate during business hours. Priority support users receive email responses within 2 hours."
+  },
+  {
+    "category": "Features",
+    "question": "What features are included in the free plan?",
+    "answer": "The free plan includes: up to 3 projects, 1GB storage, basic analytics, email support, and access to core features. Upgrades unlock unlimited projects, advanced analytics, priority support, and API access."
+  },
+  {
+    "category": "Features",
+    "question": "Does the app support team collaboration?",
+    "answer": "Yes. On Pro and Enterprise plans, you can invite unlimited team members, assign roles (Admin, Editor, Viewer), share projects, leave comments, and track changes in real time."
+  },
+  {
+    "category": "Features",
+    "question": "Is there an API available?",
+    "answer": "Yes. REST and GraphQL APIs are available on Pro and Enterprise plans. Full API documentation is at docs.company.com/api. Rate limits apply: 1000 requests/hour on Pro, unlimited on Enterprise."
+  }
+]
